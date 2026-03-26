@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    color: rgb(100, 100, 100);
+}
+p {
+    color: rgb(161, 161, 161);
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: solid 1px lightgray;
+    width:100%;
+}
+#header {
+    display: flex;
+    flex-direction: row;
+    width: 960px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4% 0;
+}
+#title_page {
+    font-size: 28px;
+    color: rgb(100, 100, 100);
+}
+nav {
+    padding: 16px;
+    background-color: rgb(217, 76, 80);
+    border-radius: 8px;
+}
+ul {
+    display:flex;
+    flex-direction: row;
+    list-style: none;
+    text-decoration: none;
+}
+li {
+    padding: 8px;
+    color:white;
+}
+#hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    padding: 4%;
+    border-bottom: solid 1px lightgray;
+}
+#title_hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1{
+    font-size:28px;
+    font-weight: 500;
+    text-align: center;
+}
+#img_hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 960px;
+    height: 350px;
+    margin-top: 4%;
+    background-color: rgb(60, 60, 60);
+}
+#img_hero h6 {
+    color:white;
+    font-size: 36px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4%;
+    border-bottom: solid 1px lightgray;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 960px;
+    margin-top: 4%;
+    gap: 20px;
+}
+.card {
+    width: 310px;
+}
+.tilte_section, h2 {
+    color: white;
+    padding: 2px 20px;
+    width: fit-content;
+    border-radius: 6px;
+    background-color: rgb(217, 76, 80);
+}
+h3 {
+    margin-bottom: 4%;
+}
+button {
+    background-color: transparent;
+    border: none;
+    color: rgb(217, 76, 80);
+    margin-top: 4%;
+}
+.card_player {
+    width: 200px;
+}
+.info_player p{
+    margin-top: 4%;
+}
+.img_player {
+    width: 175px;
+    height: 175px;
+    background-color: grey;
+}
+#work div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 160px;
+    background-color: grey;
+    color: white;
+}

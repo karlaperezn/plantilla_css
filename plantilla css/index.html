@@ -2,125 +2,152 @@
 <html>
     <head>
         <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
-        <title>Práctica</title>
+        <link rel="stylesheet" href="CSS/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+        <title>Práctica Plantilla CSS</title>
     </head>
     <body>
         <header>
+            <div id="header">
             <div id="titulo_website">
-            <h2>COMPOSITION</h2>
+            <p id="title_page">COMPOSITION</p>
             <p>Free PSD Website Template</p>
             </div>
             <nav>
                 <ul>
-                    <li a href="">HOMEPAGE</li>
-                    <li a href="">STYLE DEMO</li>
-                    <li a href="">FULL WIDTH</li>
-                    <li a href="">DROPDOWN</li>
-                    <li a href="">LINK TEXT</li>
+                    <li><a href="#hero">HOME</a></li>
+                    <li><a href="#our_services">OUR SERVICES</a></li>
+                    <li><a href="#our_players">OUR PLAYERS</a></li>
+                    <li><a href="#latest_work">LATEST WORK</a></li>
+                    <li><a href="http://www.google.com" target="_blank">GOOGLE</a></li>
                 </ul>
             </nav>
+            </div>
         </header>
         <main>
             <section id="hero">
-                <div>
+            <div class="section">
+                <div id="title_hero">
                     <h1>
-                        <em>"Lorem ipsum dolor sit amet, consectetur adipscing elit. Nunc non diam erat. In fringilla massa ut nisi ullamcorper pellentesque"</em>
+                        <em>"Lorem ipsum dolor sit amet, consectetur adipscing elit. Nunc non diam </em>
+                    </h1>
+                    <h1>
+                        <em>erat. In fringilla massa ut nisi ullamcorper pellentesque"</em>
                     </h1>
                     <div id="img_hero">
-                        <img src="" alt="">
+                        <h6>960 x 350px</h6>
                     </div>
                 </div>
+            </div>
             </section>
             <section id="our_services">
                 <div class="tilte_section">
                     <h2>OUR SERVICES</h2>
                 </div>
-                <div id="cards">
+                <div id="cards" class="container">
                     <div class="card">
-                        <h3>Indonectetud facilis</h3>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit esse optio laudantium recusandae, expedita consequatur culpa perspiciatis in veritatis corrupti!</p>
-                        <button>Read More</button>
+                        <h3><i class="fa-solid fa-medal"></i>Indonectetud facilis</h3>
+                        <p>Vestibulumaccumsan egestibulum eu justo corvallis auge estas apnea elitistas intesque sed. Facilispede estibulum nulla orna nisl veli elio ac aliquot non tincidunt.</p>
+                        <button>Read More <i class="fa-solid fa-arrow-right"></i></button>
                     </div>
                     <div class="card">
-                        <h3>Indonectetud facilis</h3>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit esse optio laudantium recusandae, expedita consequatur culpa perspiciatis in veritatis corrupti!</p>
-                        <button>Read More</button>
+                        <h3><i class="fa-solid fa-bullseye"></i>Indonectetud facilis</h3>
+                        <p>Vestibulumaccumsan egestibulum eu justo corvallis auge estas apnea elitistas intesque sed. Facilispede estibulum nulla orna nisl veli elio ac aliquot non tincidunt.</p>
+                        <button>Read More <i class="fa-solid fa-arrow-right"></i></button>
                     </div>
                     <div class="card">
-                        <h3>Indonectetud facilis</h3>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit esse optio laudantium recusandae, expedita consequatur culpa perspiciatis in veritatis corrupti!</p>
-                        <button>Read More</button>
+                        <h3><i class="fa-solid fa-chess-knight"></i>Indonectetud facilis</h3>
+                        <p>Vestibulumaccumsan egestibulum eu justo corvallis auge estas apnea elitistas intesque sed. Facilispede estibulum nulla orna nisl veli elio ac aliquot non tincidunt.</p>
+                        <button>Read More <i class="fa-solid fa-arrow-right"></i></button>
                     </div>
-                </div>
+                    </div>
             </section>
+           
             <section id="our_players">
                 <div class="tilte_section">
                     <h2>OUR PLAYERS</h2>
                 </div>
-                <div id="cards_players">
+                <!-- cards players -->
+                <div id="cards_players" class="container">
+                    <!-- card individual -->
                     <div class="card_player">
+                        <!-- player img -->
                         <div class="img_player">
-                        <img src="">
+                        <img src="https://images.pexels.com/photos/3116381/pexels-photo-3116381.jpeg">
                         </div>
+                        <!-- player texto -->
                         <div class="info_player">
-                            <p>
-                                <strong>Name:</strong> John Doe
-                            </p>
-                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa, eum.</p>
-                            <buttom>View Profile</buttom>
-                        </div>
-                        <div class="card_player">
-                        <div class="img_player">
-                        <img src="">
-                        </div>
-                        <div class="info_player">
-                            <p>
-                                <strong>Name:</strong> John Doe
-                            </p>
-                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa, eum.</p>
-                            <buttom>View Profile</buttom>
-                        </div>
-                        <div class="card_player">
-                        <div class="img_player">
-                        <img src="">
-                        </div>
-                        <div class="info_player">
-                            <p>
-                                <strong>Name:</strong> John Doe
-                            </p>
-                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa, eum.</p>
-                            <buttom>View Profile</buttom>
-                        </div>
-                        <div class="card_player">
-                        <div class="img_player">
-                        <img src="">
-                        </div>
-                        <div class="info_player">
-                            <p>
-                                <strong>Name:</strong> John Doe
-                            </p>
-                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa, eum.</p>
-                            <buttom>View Profile</buttom>
-                        </div>
-                        <div class="card_player">
-                        <div class="img_player">
-                        <img src="">
-                        </div>
-                        <div class="info_player">
-                            <p>
-                                <strong>Name:</strong> John Doe
-                            </p>
-                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa, eum.</p>
-                            <buttom>View Profile</buttom>
+                            <p><strong>Name:</strong> John Doe</p>
+                            <p>Justo corvallis auge estas anegan elitistas intesque sed facilispede estibulum nulla.</p>
+                            <button>View Profile <i class="fa-solid fa-arrow-right"></i></button>
                         </div>
                     </div>
+                    <!-- card individual -->
+                    <div class="card_player">
+                        <!-- player img -->
+                        <div class="img_player">
+                        <img src="https://images.pexels.com/photos/3116381/pexels-photo-3116381.jpeg">
+                        </div>
+                        <!-- player texto -->
+                        <div class="info_player">
+                            <p><strong>Name:</strong> John Doe</p>
+                            <p>Justo corvallis auge estas anegan elitistas intesque sed facilispede estibulum nulla.</p>
+                            <button>View Profile <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    <!-- card individual -->
+                    <div class="card_player">
+                        <!-- player img -->
+                        <div class="img_player">
+                        <img src="https://images.pexels.com/photos/3116381/pexels-photo-3116381.jpeg">
+                        </div>
+                        <!-- player texto -->
+                        <div class="info_player">
+                            <p><strong>Name:</strong> John Doe</p>
+                            <p>Justo corvallis auge estas anegan elitistas intesque sed facilispede estibulum nulla.</p>
+                            <button>View Profile <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    <!-- card individual -->
+                    <div class="card_player">
+                        <!-- player img -->
+                        <div class="img_player">
+                        <img src="https://images.pexels.com/photos/3116381/pexels-photo-3116381.jpeg">
+                        </div>
+                        <!-- player texto -->
+                        <div class="info_player">
+                            <p><strong>Name:</strong> John Doe</p>
+                            <p>Justo corvallis auge estas anegan elitistas intesque sed facilispede estibulum nulla.</p>
+                            <button>View Profile <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    <!-- card individual -->
+                    <div class="card_player">
+                        <!-- player img -->
+                        <div class="img_player">
+                        <img src="https://images.pexels.com/photos/3116381/pexels-photo-3116381.jpeg">
+                        </div>
+                        <!-- player texto -->
+                        <div class="info_player">
+                            <p><strong>Name:</strong> John Doe</p>
+                            <p>Justo corvallis auge estas anegan elitistas intesque sed facilispede estibulum nulla.</p>
+                            <button>View Profile <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                    <!-- final player -->
                 </div>
+            
+            
             </section>
             <section id="latest_work">
                 <div class="tilte_section">
-                    <h2>Latest Work</h2>
+                    <h2>LATEST WORK</h2>
                 </div>
-                <div id="work">
+                <!-- cards work -->
+                <div id="work" class="container">
                     <div>
                         <p>300 x 160px</p>
                     </div>
@@ -131,10 +158,72 @@
                         <p>300 x 160px</p>
                     </div>
                 </div>
+                <!-- cards work -->
             </section>
         </main>
         <footer>
-            
+            <div id="footer">
+                <div id="footer1">
+                    <!-- column 1-->
+                    <div id="column1">
+                        <h3>Latest From The blog</h3>
+                        <!-- column 1 row 1-->
+                        <div class="col1_row">
+                            <div class="img_footer">
+                                <img src="">
+                            </div>
+                            <div class="col1_text">
+                                <h4>Metuervestas mus lacinia</h4>
+                                <p>Convallisijusto vestas mus pellentum aemeansa pibu lum in aliquam volut pat integest nulla. Acsed sed nunc at fring maurisusce at elis ut vitae laorem.</p>
+                            </div>
+                        </div>
+                        <!-- column 1 row 2-->
+                        <div class="col1_row">
+                            <div class="img_footer">
+                                <img src="">
+                            </div>
+                            <div class="col1_text">
+                                <h4>Metuervestas mus lacinia</h4>
+                                <p>Convallisijusto vestas mus pellentum aemeansa pibu lum in aliquam volut pat integest nulla. Acsed sed nunc at fring maurisusce at elis ut vitae laorem.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- column 2-->
+                    <div id="column2" class="column_footer">
+                        <h3>Company Details</h3>
+                        <!-- column 2 row 1-->
+                        <ul>
+                            <li>Company Name</li>
+                            <li>Street Name & Number</li>
+                            <li>Town</li>
+                            <li>Postcode/Zip</li>
+                        </ul>
+                        <!-- column 2 row 2-->
+                        <ul>
+                            <li>Tel: xxxx xxxxxxxx</li>
+                            <li>Fax: xxxx xxxxxxxx</li>
+                            <li>Email: <a href="#">contact@mydomain.com</a></li>
+                        </ul>
+                        <!-- column 2 row 3-->
+                        <ul>
+                            <li><strong>Office Hours</strong></li>
+                            <li>Monday - Friday: 08:00 - 17:30</li>
+                            <li>Saturday: 08:00 - 13:00</li>
+                        </ul>
+                    </div>
+                    <!-- column 3-->
+                    <div id="column3" class="column_footer">
+                        <h3>Contact Us</h3>
+                        <p>Convallisijusto vestas mus pellentum aemeansa pibu lum in aliquam volut pat integest nulla. Acsed sed nunc at fring maurisusce at elis ut vitae laorem.</p>
+                    </div>
+                </div>
+                <div id="footer2">
+                    <div id="contenido_footer2">
+                    <p>Copyright ® 2013 - All Rights Reserved - Domain Name</p>
+                    <p>Template by OS Templates</p>
+                    </div>    
+                </div>    
+            </div>
         </footer>
     </body>
 </html>
